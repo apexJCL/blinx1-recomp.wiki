@@ -54,6 +54,6 @@ It's the **Model colour fix** mod on the Mods page of the F10 menu, on by defaul
 
 ### Other models
 
-I checked every world, the bosses, the last boss and the attract demo. Only this one model picks up the leftover: the floater and the spiker it turns into. Eighteen other models also skip the specular command, but their polygons don't ask the GPU to add a specular colour, so the leftover never reaches the screen.
+I checked every world, the bosses, the last boss and the attract demo. Only this one model picks up the leftover: the floater and the spiker it turns into. Eighteen other models also skip the specular command, but every one of their polygons carries a flag that makes the builder write a zero highlight instead of the variable, so the leftover never reaches them.
 
 *Status: fixed after the 2026.12.1 release; ships in the next one.*
