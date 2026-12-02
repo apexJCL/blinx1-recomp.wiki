@@ -66,6 +66,12 @@ pack = "my-mod.pack"   # a bare name is looked for in the textures folder, then 
 
 A file in the `textures` folder is never loaded on its own: until you pick it, the game stays stock.
 
+## Editing an existing pack (the HD pack, say)
+
+The game loads **one pack at a time**. A pack you build with the steps above holds only your edits, so loading it replaces the HD pack (`./blinx1 enhance textures build`) rather than adding to it.
+
+There's no way yet to unpack an existing pack into PNGs and repack it with your changes. I'm adding one to the CLI, and this section will list the commands once it ships.
+
 ## Checking that it works
 
 - At start, the log (`logs/game-*.log`) says `[ENHANCE] textures.pack=<path> (<n> entries, ...)`.
