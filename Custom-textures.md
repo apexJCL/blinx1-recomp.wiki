@@ -70,7 +70,20 @@ A file in the `textures` folder is never loaded on its own: until you pick it, t
 
 The game loads **one pack at a time**. A pack you build with the steps above holds only your edits, so loading it replaces the HD pack (`./blinx1 enhance textures build`) rather than adding to it.
 
-There's no way yet to unpack an existing pack into PNGs and repack it with your changes. I'm adding one to the CLI, and this section will list the commands once it ships.
+To customise a pack you have (the HD pack, or one someone shared), unpack it to PNGs, edit those, and repack it:
+
+1. **Unpack.** `./blinx1 enhance textures unpack dist/enhance/textures/textures.pack` writes one PNG per texture to `dist/enhance/unpack/` (named by its hash), plus an `index.json`. Add `--list` to print the entries without writing anything, `--only HASH` to unpack just some, or `--out DIR` for another folder.
+2. **Edit.** Change any `<hash>.png` you like. Any size works as long as the aspect stays the same. Leave the other files alone.
+3. **Repack.** `./blinx1 enhance textures repack dist/enhance/unpack` writes the new pack to `dist/enhance/repack/`. Only the PNGs you changed are re-encoded. Every other texture is copied from the original pack byte for byte, so with no edits you get the same file back.
+4. **Load it** from the Pack page of the F10 menu, as in step 5 above.
+
+Good to know:
+- Each edited texture is compressed again when it's saved, as when the pack was first built. Textures you didn't touch never are.
+- Some image editors blank the colour under fully transparent pixels when they save. That counts as an edit, so the texture is re-encoded even if it looks the same.
+- A few palette-tinted textures have no picture to edit; they are carried over unchanged, and repack names them.
+- Repack needs free disk space of about twice the pack size, plus your edits.
+
+These commands come with the build tool in the release after 2026.12.1. On 2026.12.1 itself, `unpack` isn't there yet.
 
 ## Checking that it works
 
