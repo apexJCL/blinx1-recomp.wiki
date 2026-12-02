@@ -10,6 +10,10 @@ Guides and how-tos for the [BLiNX 1 recomp](https://github.com/apexJCL/blinx1-re
 
 - [[Custom textures]]: replace the game's textures with your own edits, as a texture pack.
 
+## Known issues
+
+- [[Original bugs the Xbox hid]]: bugs in the game's own code that only show off the console, and how the port handles them.
+
 ## Ground rules
 
 Everything here starts from **your own, legally obtained copy** of the game. Bundles, dumps and texture packs are made from your game files: keep them on your own machines, and never share or upload them. Share your edits as instructions or as your own original artwork, never as files taken from the game.
