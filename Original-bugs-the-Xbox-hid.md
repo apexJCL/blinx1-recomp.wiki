@@ -10,6 +10,8 @@ This port matches what the original hardware shows. When a bug like this turns u
 
 **Why.** The function that builds a model's vertices reads two colours from the model's data: a diffuse colour and a specular (highlight) colour. Some models never set a specular colour. The code still copies its local slot for it into every vertex, without ever setting that slot. On the Xbox that slot holds a value close to zero, so nothing shows. In the recomp the slot holds a leftover pointer, which as a colour is a bright green-cyan. The game's lighting then adds it to the floater's body.
 
-**The fix.** The slot starts at zero, which is what a model that sets its specular colour to zero would give. Models that set their own specular colour are unchanged. It's on by default; `RECOMP_FIX_MODEL_VERTEX_COLORS=0` (in `config/launch.env`) runs the original code.
+**The fix.** The slot starts at zero, which is what a model that sets its specular colour to zero would give. Models that set their own specular colour are unchanged. It's the **Model colour fix** mod on the Mods page of the F10 menu, on by default; switching it off runs the original code from the next stage load. `RECOMP_FIX_MODEL_VERTEX_COLORS=0` (in `config/launch.env`) also turns it off.
 
-*Status: fixed after the 2026.12.1 release; ships in the next one. Whether other models were also affected is still being checked.*
+**Other models.** I checked every world, the bosses, the last boss and the attract demo. Only this one model takes the leftover value: the floater and the spiker it turns into. Eighteen other models also skip the specular colour, but they mark every polygon so the colour is zero anyway. The leftover value changes each time the game rebuilds its models, not per stage, which is why the floater looks right in the attract demo by luck.
+
+*Status: fixed after the 2026.12.1 release; ships in the next one.*
