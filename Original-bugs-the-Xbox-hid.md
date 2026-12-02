@@ -8,9 +8,9 @@ This port matches what the original hardware shows. When a bug like this turns u
 
 **What you'd see.** In round 2, stage 2, the floating enemy (and the spiker it turns into) came out a washed, bright cyan instead of a deep blue. Seen from the side, its green band got a lime patch, which made the texture's dark blocks stand out as a black blotch on its underside. On a real Xbox the body is blue and the band is dark all over.
 
-![The floater in this port with the fix on (left) and on Xbox One hardware (right): blue body, dark green band](images/floater-fix-vs-hardware.png)
+![The floater four ways: xemu and this port without the fix show a washed cyan body; Xbox One hardware and this port with the fix show a blue body with a dark green band](images/floater-4way.png)
 
-*Left: this port with the fix on. Right: Xbox One hardware.*
+*From left: xemu, this port without the fix, Xbox One hardware, this port with the fix. xemu has the same leftover highlight as the unfixed port, so it is no reference here; the hardware is.*
 
 ### What happened
 
