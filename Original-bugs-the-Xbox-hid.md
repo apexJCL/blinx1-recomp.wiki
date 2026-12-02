@@ -18,7 +18,13 @@ The two hardware references, full frame (the floater is circled):
 |---|---|
 | ![BLiNX round 2-2 on an original Xbox: the floater is blue on top with a dark green band](images/floater-original-xbox.jpg) | ![BLiNX round 2-2 on Xbox One backward compatibility: the floater is blue with a dark green band](images/floater-xbox-one-bc.jpg) |
 
-*Both are frames from gameplay videos. The original Xbox capture is soft from composite video and re-encoding, but the colours match: a blue body and a dark green band, with no cyan or lime.*
+*Both are frames from gameplay videos. The original Xbox capture is softer from the video capture and re-encoding, but the colours match: a blue body and a dark green band, with no cyan or lime.*
+
+Frames courtesy of:
+- Original Xbox: [ZetaKong](https://www.youtube.com/@RetronyashJr), [Blinx 1 The Time Sweeper, Xbox OG gameplay on real hardware](https://www.youtube.com/watch?v=bUOGLisRt7E)
+- Xbox One: [★WishingTikal★](https://www.youtube.com/@WishingTikal), [Blinx: The Time Sweeper full game 100% longplay](https://www.youtube.com/watch?v=OFr7LuRuVZU)
+
+Thanks to both for recording the game on real consoles.
 
 ### What happened
 
