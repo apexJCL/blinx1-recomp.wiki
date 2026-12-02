@@ -12,6 +12,14 @@ This port matches what the original hardware shows. When a bug like this turns u
 
 *From left: xemu, this port without the fix, Xbox One hardware, this port with the fix. xemu has the same leftover highlight as the unfixed port, so it is no reference here; the hardware is.*
 
+The two hardware references, full frame (the floater is circled):
+
+| Original Xbox | Xbox One (backward compatibility) |
+|---|---|
+| ![BLiNX round 2-2 on an original Xbox: the floater is blue on top with a dark green band](images/floater-original-xbox.jpg) | ![BLiNX round 2-2 on Xbox One backward compatibility: the floater is blue with a dark green band](images/floater-xbox-one-bc.jpg) |
+
+*Both are frames from gameplay videos. The original Xbox capture is soft from composite video and re-encoding, but the colours match: a blue body and a dark green band, with no cyan or lime.*
+
 ### What happened
 
 Every model in the game is built once, when the game loads, by one function that turns the model's data into the vertices the GPU draws. Each vertex carries two colours:
